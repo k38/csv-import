@@ -1,0 +1,5 @@
+User ID,Customer Name,Address,Tel,Email,Rank,LineID,Gender,BirthDate,JoinDate,ResignDate
+1001,山田 太郎,東京都渋谷区1-1-1,090-1234-5678,taro@example.com,A,line_taro,Male,1980/01/01,2023/01/01,
+1002,鈴木 花子,大阪府大阪市北区２－２－２,０８０-５５５５-１２３４,hanako@test.co.jp,S,line_hanako,Female,1990/05/15,2022/12/01,
+1003,佐藤 次郎,神奈川県横浜市西区1-5,0312345678,jiro.sato@sample.net,B,line_jiro,,1985-08-20,2024-01-10,
+1004,Tanaka Miyuki,Sapporo City,09098765432,,C,line_miyuki,F,1995/11/30,2023/05/05,2024/03/31
